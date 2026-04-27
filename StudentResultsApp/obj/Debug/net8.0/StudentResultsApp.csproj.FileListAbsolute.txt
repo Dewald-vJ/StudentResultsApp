@@ -1,0 +1,14 @@
+C:\Users\Dewald\source\repos\StudentResultsApp\StudentResultsApp\bin\Debug\net8.0\StudentResultsApp.exe
+C:\Users\Dewald\source\repos\StudentResultsApp\StudentResultsApp\bin\Debug\net8.0\StudentResultsApp.deps.json
+C:\Users\Dewald\source\repos\StudentResultsApp\StudentResultsApp\bin\Debug\net8.0\StudentResultsApp.runtimeconfig.json
+C:\Users\Dewald\source\repos\StudentResultsApp\StudentResultsApp\bin\Debug\net8.0\StudentResultsApp.dll
+C:\Users\Dewald\source\repos\StudentResultsApp\StudentResultsApp\bin\Debug\net8.0\StudentResultsApp.pdb
+C:\Users\Dewald\source\repos\StudentResultsApp\StudentResultsApp\obj\Debug\net8.0\StudentResultsApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dewald\source\repos\StudentResultsApp\StudentResultsApp\obj\Debug\net8.0\StudentResultsApp.AssemblyInfoInputs.cache
+C:\Users\Dewald\source\repos\StudentResultsApp\StudentResultsApp\obj\Debug\net8.0\StudentResultsApp.AssemblyInfo.cs
+C:\Users\Dewald\source\repos\StudentResultsApp\StudentResultsApp\obj\Debug\net8.0\StudentResultsApp.csproj.CoreCompileInputs.cache
+C:\Users\Dewald\source\repos\StudentResultsApp\StudentResultsApp\obj\Debug\net8.0\StudentResultsApp.dll
+C:\Users\Dewald\source\repos\StudentResultsApp\StudentResultsApp\obj\Debug\net8.0\refint\StudentResultsApp.dll
+C:\Users\Dewald\source\repos\StudentResultsApp\StudentResultsApp\obj\Debug\net8.0\StudentResultsApp.pdb
+C:\Users\Dewald\source\repos\StudentResultsApp\StudentResultsApp\obj\Debug\net8.0\StudentResultsApp.genruntimeconfig.cache
+C:\Users\Dewald\source\repos\StudentResultsApp\StudentResultsApp\obj\Debug\net8.0\ref\StudentResultsApp.dll

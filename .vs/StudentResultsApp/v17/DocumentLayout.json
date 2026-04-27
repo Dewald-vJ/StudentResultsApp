@@ -1,12 +1,54 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Dewald\\source\\repos\\StudentResultsApp\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BBBD3F47-DD07-463D-9C14-55BC8B467811}|StudentResultsApp\\StudentResultsApp.csproj|c:\\users\\dewald\\source\\repos\\studentresultsapp\\studentresultsapp\\.gitignore||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{BBBD3F47-DD07-463D-9C14-55BC8B467811}|StudentResultsApp\\StudentResultsApp.csproj|solutionrelative:studentresultsapp\\.gitignore||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBBD3F47-DD07-463D-9C14-55BC8B467811}|StudentResultsApp\\StudentResultsApp.csproj|c:\\users\\dewald\\source\\repos\\studentresultsapp\\studentresultsapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBBD3F47-DD07-463D-9C14-55BC8B467811}|StudentResultsApp\\StudentResultsApp.csproj|solutionrelative:studentresultsapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\Dewald\\source\\repos\\StudentResultsApp\\StudentResultsApp\\.gitignore",
+              "RelativeDocumentMoniker": "StudentResultsApp\\.gitignore",
+              "ToolTip": "C:\\Users\\Dewald\\source\\repos\\StudentResultsApp\\StudentResultsApp\\.gitignore",
+              "RelativeToolTip": "StudentResultsApp\\.gitignore",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-27T09:12:49.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dewald\\source\\repos\\StudentResultsApp\\StudentResultsApp\\Program.cs",
+              "RelativeDocumentMoniker": "StudentResultsApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Dewald\\source\\repos\\StudentResultsApp\\StudentResultsApp\\Program.cs",
+              "RelativeToolTip": "StudentResultsApp\\Program.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAUwBcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T09:07:45.377Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
